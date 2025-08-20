@@ -1,0 +1,111 @@
+*{
+  padding: 0;
+  margin:0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+body{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+.container{
+  width: 400px;
+  background-color: rgb(237, 246, 255);
+  height: fit-content;
+  border-radius: 30px;
+  padding: 28px;
+}
+.search-box{
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-box input{
+  font-size: 20px;
+  padding:10px;
+  text-transform: capitalize;
+  background-color: rgba(56, 75, 75, 0.087);
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.search-box button{
+  height: 40px;
+  width: 50px;
+  background-color: rgba(56, 75, 75, 0.087);
+  border-radius: 10px;
+  cursor: pointer;
+  /* increase size of icon.*/
+  font-size: 20px; 
+}
+.search-box button:hover{
+   box-shadow: 3px 3px 7px rgba(45, 75, 75, 0.883);
+}
+.search-box input:focus-within{
+  box-shadow: 3px 3px 7px rgba(45, 75, 75, 0.883);
+}
+.weather-body {
+  height: fit-content;
+  width:100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.weather-body img{
+  height:150px;
+  width:150px;
+  border-radius: 30px;
+  margin:10px;
+   box-shadow: 10px 10px 7px rgba(28, 47, 47, 0.886);
+}
+.weather-body .temperature,.weather-body .description{
+  font-size: 25px;
+  font-weight: 600; 
+  text-transform: capitalize; 
+}
+.contain{
+  margin:30px;
+  display: flex;
+  height: fit-content;
+  width:fit-content;
+  flex-direction: column;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+footer{  
+  display: none;
+  height: fit-content;
+  width:100%;
+  justify-content: space-between;
+}
+.contain img{
+  height: 40px;
+  width: 40px;
+}
+.undefine{  
+  height: 30vh;
+  width:30vh;
+  display:none;
+  flex-direction: column;
+  justify-content:left;
+  align-items: left;
+}
+.undefine .not{
+  height:200px;
+  width:200px;
+  margin:10px;
+  border-radius: 20px;
+  box-shadow: 13px 13px 7px rgba(28, 47, 47, 0.886);
+}
+.loc{
+  font-size: 20px;
+  margin-top:20px;
+}
